@@ -100,5 +100,6 @@
 <a href="https://github.com/pt-ship-nominations">Pt ship nominations</a>
 <a href="https://github.com/pt-everypony">Pt Everypony</a>
 <a href="https://github.com/piddlesjet">Piddlesjet</a>
+<a href="https://github.com/cosplaytown">CosplayTown</a>
 </p>
  
